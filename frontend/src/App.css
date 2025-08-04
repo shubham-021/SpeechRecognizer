@@ -1,0 +1,95 @@
+.audio-streamer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.connection-status {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.status-indicator.connected {
+  color: green;
+  font-weight: bold;
+}
+
+.status-indicator.disconnected {
+  color: red;
+  font-weight: bold;
+}
+
+.session-id {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.recording-controls,
+.transcript-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.record-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.record-btn.recording {
+  background: #dc3545;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.7; }
+  100% { opacity: 1; }
+}
+
+.connect-btn, .disconnect-btn, .clear-btn {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.transcript-container {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  background: #f9f9f9;
+}
+
+.transcript-text {
+  min-height: 100px;
+  padding: 10px;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 3px;
+  white-space: pre-wrap;
+  font-family: monospace;
+}
